@@ -1,0 +1,175 @@
+section{
+    background-color: #ffffff; 
+}
+
+
+img{
+    width: 650px;
+    box-shadow: rgba(168, 148, 87, 0.502);
+}
+
+.navbar{
+     background-color: #ffc10780; 
+}
+
+.navbar a {
+    color: black;
+    font-size: 18px;
+    font-weight: 450;
+}
+
+
+.container-two{
+        background-color: #ffc107be; 
+        border-top-right-radius: 50px;
+}
+
+.paraghap p{
+    font-size: 20px;
+}
+
+.images {
+    padding-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.container-tw h1{
+    text-align: center;
+    font-size: 40px;
+}
+
+.container-tw{
+    background-color: #ffffff;
+    justify-items: center;
+    
+}
+
+.container-tw img{
+    background-color: bisque;
+    padding-left: 60px;
+    width: 300px;
+}
+
+.items img{
+    margin: 10px;
+    border-radius: 20px;
+}
+
+.items P{
+    background-color: bisque;
+}
+
+.p2p{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.p2p{
+    border-radius: 20px ;
+    margin-left: 10px;
+    width: 90%;
+}
+
+
+
+.containers-tow{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    height: 130vh;
+    background-color:  #f3ecec;
+}
+
+
+
+.itemss img{
+    float: right;
+    width: 650px;
+   
+}
+
+.itemss p{
+ align-items: center;
+ justify-items: end;
+ 
+}
+
+.item{ 
+   display: flex;
+   flex-wrap: wrap;
+
+}
+
+
+.good{
+    display: flex;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    height: 10vh;
+    align-items: center;
+    border: none;
+    background-color: bisque;
+}
+
+.good h2{
+   font-size: 20px;
+}
+
+.good :hover{
+    color: #f6f6f6;
+}
+
+.containers{
+    background-color: #f1f1c7;
+}
+
+.Blog-text{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 10px;
+}
+.blog{
+    background-color: rgb(255, 255, 255);
+    width: 400px;
+    padding: 20px;
+    margin: 10px;
+    justify-content: space-around;
+    border-radius: 20px;
+}
+.img-box {
+    display: flex;
+    justify-content: center;
+}
+
+.img-box img{
+    width: 45px;
+    border-radius: 50px;
+}
+
+.img-box h4{
+    margin: 5px;
+    font-size: 20px;
+    padding-top: 10px;
+}
+
+.blog i{
+    font-size: 30px;
+    text-align: end;
+}
+
+
+
+@media (max-width: 768px) {
+   .paraghap p{
+    font-size: 10px;
+    text-align: center;
+}
+.paraghap h3{
+    font-size: 18px;
+}
+.container-tw{
+    margin-left: 40px;
+   
+}
+}
